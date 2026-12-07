@@ -20,6 +20,8 @@ AI
 - https://github.com/paullarionov/claude-certified-architect -> Claude Guides
 - https://github.com/jbarbier/CLAUDE.md/blob/main/CLAUDE.md -> Senior Claude.MD file
 - https://github.com/mattpocock/skills -> Matt Pocock Skills
+- https://github.com/tt-a1i/archify -> Create diagrams to explain things
+- https://github.com/sidharthrajaram/walle -> Cleanup AI generated stuff
 
 Learning
 - https://github.com/nilbuild/developer-roadmap -> Developer Roadmaps
